@@ -1,0 +1,15 @@
+{
+  "name": "pi-lmstudio-sync",
+  "version": "1.0.0",
+  "description": "Automatic model synchronization from LM Studio to pi with capabilities metadata",
+  "keywords": ["pi-package", "pi", "extension", "lmstudio", "model-sync"],
+  "license": "MIT",
+  "author": "Your Name",
+  "type": "module",
+  "pi": {
+    "extensions": ["./extensions/local-model-sync.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
